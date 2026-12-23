@@ -1,0 +1,13 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+mlua = { version = "0.11", features = ["luajit", "vendored", "serialize"] }
+base64 = "0.22"
+flate2 = "1"
+serde = { version = "1", features = ["derive"] }
+
+[patch.crates-io]
+luajit-src = { path = "../vendor/luajit-src" }

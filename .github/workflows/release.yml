@@ -1,0 +1,30 @@
+# Builds the Windows installer. When the version in tauri.conf.json is new,
+# it is published as a release.
+name: release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows-installer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-mingw-w64-x86-64 g++-mingw-w64-x86-64 nsis zip
+          rustup target add x86_64-pc-windows-gnu
+      - name: Test
+        run: cargo test --manifest-path market/Cargo.toml
+      - name: Build
+        run: ./scripts/package.sh
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="v$(jq -r .version src-tauri/tauri.conf.json)"
+          gh release view "$version" >/dev/null 2>&1 && exit 0
+          gh release create "$version" dist/*.exe dist/*.zip --target "$GITHUB_SHA" --title "Path of Guide $version" --notes-file docs/release-notes.md

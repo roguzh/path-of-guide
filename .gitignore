@@ -1,0 +1,4 @@
+target/
+/pob/
+/dist/
+/src-tauri/gen/

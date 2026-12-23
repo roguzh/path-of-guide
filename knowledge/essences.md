@@ -1,0 +1,76 @@
+# Essences: what each one adds, by item type
+From Path of Building's game data, built 2026-12-22.
+
+- Lesser Essence of the Body: Helmet and others: +(30-39) to maximum Life | Ring, Amulet: +(20-29) to maximum Life
+- Lesser Essence of the Mind: Belt and others: +(25-34) to maximum Mana
+- Lesser Essence of Abrasion: One Hand Sword and others: Adds (4-6) to (7-11) Physical Damage | Two Hand Sword and others: Adds (5-8) to (9-14) Physical Damage
+- Lesser Essence of Flames: One Hand Sword and others: Adds (4-6) to (7-10) Fire Damage | Two Hand Sword and others: Adds (5-9) to (9-15) Fire Damage
+- Lesser Essence of Ice: One Hand Sword and others: Adds (3-5) to (6-9) Cold Damage | Two Hand Sword and others: Adds (5-8) to (8-13) Cold Damage
+- Lesser Essence of Electricity: One Hand Sword and others: Adds 1 to (13-19) Lightning Damage | Two Hand Sword and others: Adds (1-2) to (17-25) Lightning Damage
+- Lesser Essence of Ruin: Helmet and others: +(4-7)% to Chaos Resistance
+- Lesser Essence of Battle: One Hand Sword and others: +(61-84) to Accuracy Rating
+- Lesser Essence of Sorcery: Wand: (24-26)% more Spell Damage | Focus: (13-15)% more Spell Damage | Staff: (38-43)% more Spell Damage
+- Lesser Essence of Haste: One Hand Sword and others: (11-13)% increased Attack Speed | Bow, Crossbow, TrapTool: (8-10)% increased Attack Speed
+- Essence of the Body: Belt and others: +(100-119) to maximum Life | Amulet, Boots, Gloves, Ring: +(80-99) to maximum Life
+- Essence of the Mind: Boots, Gloves, Helmet, Belt: +(65-79) to maximum Mana | Ring, Amulet: +(80-89) to maximum Mana
+- Essence of Abrasion: One Hand Sword and others: Adds (10-15) to (18-26) Physical Damage | Two Hand Sword and others: Adds (13-20) to (23-34) Physical Damage
+- Essence of Flames: One Hand Sword and others: Adds (20-24) to (32-37) Fire Damage | Two Hand Sword and others: Adds (27-34) to (41-52) Fire Damage
+- Essence of Ice: One Hand Sword and others: Adds (17-20) to (26-32) Cold Damage | Two Hand Sword and others: Adds (23-28) to (35-43) Cold Damage
+- Essence of Electricity: One Hand Sword and others: Adds (1-3) to (55-60) Lightning Damage | Two Hand Sword and others: Adds (1-4) to (73-81) Lightning Damage
+- Essence of Ruin: Helmet and others: +(8-11)% to Chaos Resistance
+- Essence of Battle: One Hand Sword and others: +(124-167) to Accuracy Rating
+- Essence of Sorcery: Wand: (32-36)% more Spell Damage | Focus: (16-17)% more Spell Damage | Staff: (51-57)% more Spell Damage
+- Essence of Haste: One Hand Sword and others: (17-19)% increased Attack Speed | Bow, Crossbow, TrapTool: (11-13)% increased Attack Speed
+- Greater Essence of the Body: Belt and others: +(120-139) to maximum Life | Amulet, Boots, Gloves: +(100-119) to maximum Life
+- Greater Essence of the Mind: Boots, Gloves, Helmet, Belt: +(80-89) to maximum Mana | Ring, Amulet: +(90-104) to maximum Mana
+- Greater Essence of Abrasion: One Hand Sword and others: Adds (16-24) to (28-42) Physical Damage | Two Hand Sword and others: Adds (21-32) to (36-54) Physical Damage
+- Greater Essence of Flames: One Hand Sword and others: Adds (35-44) to (56-71) Fire Damage | Two Hand Sword and others: Adds (51-64) to (77-98) Fire Damage
+- Greater Essence of Ice: One Hand Sword and others: Adds (31-38) to (47-59) Cold Damage | Two Hand Sword and others: Adds (42-53) to (64-81) Cold Damage
+- Greater Essence of Electricity: One Hand Sword and others: Adds (1-6) to (85-107) Lightning Damage | Two Hand Sword and others: Adds (1-8) to (117-149) Lightning Damage
+- Greater Essence of Ruin: Helmet and others: +(16-19)% to Chaos Resistance
+- Greater Essence of Battle: Gloves and others: +(237-346) to Accuracy Rating
+- Greater Essence of Sorcery: Wand: (42-46)% more Spell Damage | Focus: (18-19)% more Spell Damage | Staff: (67-76)% more Spell Damage
+- Greater Essence of Haste: One Hand Sword and others: (23-25)% increased Attack Speed | Bow, Crossbow, TrapTool: (14-16)% increased Attack Speed
+- Perfect Essence of the Body: Body Armour: (8-10)% increased maximum Life
+- Perfect Essence of the Mind: Ring: (4-6)% increased maximum Mana
+- Perfect Essence of Enhancement: Amulet: (20-30)% increased Global Armour, Evasion and Energy Shield
+- Perfect Essence of Abrasion: One Hand Sword and others: Gain (15-20)% of Damage as Extra Physical Damage | Two Hand Sword and others: Gain (25-33)% of Damage as Extra Physical Damage
+- Perfect Essence of Flames: One Hand Sword and others: Gain (15-20)% of Damage as Extra Fire Damage | Two Hand Sword and others: Gain (25-33)% of Damage as Extra Fire Damage
+- Perfect Essence of Ice: One Hand Sword and others: Gain (15-20)% of Damage as Extra Cold Damage | Two Hand Sword and others: Gain (25-33)% of Damage as Extra Cold Damage
+- Perfect Essence of Electricity: One Hand Sword and others: Gain (15-20)% of Damage as Extra Lightning Damage | Two Hand Sword and others: Gain (25-33)% of Damage as Extra Lightning Damage
+- Perfect Essence of Ruin: Body Armour: (10-15)% of Physical Damage from Hits taken as Chaos Damage
+- Perfect Essence of Battle: One Hand Sword and others: +2 to Level of all Attack Skills | Two Hand Sword and others: +3 to Level of all Attack Skills
+- Perfect Essence of Sorcery: Wand: +2 to Level of all Spell Skills | Staff: +3 to Level of all Spell Skills
+- Perfect Essence of Haste: One Hand Sword and others: (20-25)% chance to gain Onslaught on Killing Hits with this Weapon
+- Essence of Hysteria: Helmet: +1 to Level of all Minion Skills | Body Armour: (64-97) to (98-145) Physical Thorns damage | Gloves: (25-29)% increased Critical Damage Bonus | Boots: 30% increased Movement Speed | Ring: (50-59)% increased Mana Regeneration Rate | Amulet: (19-21)% of Damage taken Recouped as Life | Belt: +(254-304) to Stun Threshold | TowerShield, Buckler, Targe, CrestShield: (20-24)% increased Block chance | Quiver: (36-40)% increased Damage with Bow Skills | Focus: (20-23)% increased Energy Shield Recharge Rate
+- Essence of Horror: Gloves, Boots: 60% increased effect of Socketed Augment Items
+- Essence of Insanity: Belt: On Corruption, Item gains two Enchantments
+- Lesser Essence of Seeking: One Hand Sword and others: (17-26)% increased Critical Hit Chance | Focus, Wand: (34-39)% increased Critical Hit Chance for Spells | Staff: (50-59)% increased Critical Hit Chance for Spells
+- Essence of Seeking: One Hand Sword and others: (27-36)% increased Critical Hit Chance | Focus, Wand: (40-46)% increased Critical Hit Chance for Spells | Staff: (60-69)% increased Critical Hit Chance for Spells
+- Greater Essence of Seeking: One Hand Sword and others: (37-46)% increased Critical Hit Chance | Focus, Wand: (47-53)% increased Critical Hit Chance for Spells | Staff: (70-79)% increased Critical Hit Chance for Spells
+- Perfect Essence of Seeking: Body Armour: Hits against you have (40-50)% reduced Critical Damage Bonus
+- Essence of the Breach: Ring, Amulet: +20% to Maximum Quality
+- Lesser Essence of Insulation: Helmet and others: +(11-15)% to Fire Resistance
+- Essence of Insulation: Helmet and others: +(21-25)% to Fire Resistance
+- Greater Essence of Insulation: Helmet and others: +(31-35)% to Fire Resistance
+- Perfect Essence of Insulation: Belt: (26-30)% of Fire Damage taken Recouped as Life
+- Lesser Essence of Thawing: Helmet and others: +(11-15)% to Cold Resistance
+- Essence of Thawing: Helmet and others: +(21-25)% to Cold Resistance
+- Greater Essence of Thawing: Helmet and others: +(31-35)% to Cold Resistance
+- Perfect Essence of Thawing: Helmet: (26-30)% of Cold Damage taken Recouped as Life
+- Lesser Essence of Grounding: Helmet and others: +(11-15)% to Lightning Resistance
+- Essence of Grounding: Helmet and others: +(21-25)% to Lightning Resistance
+- Greater Essence of Grounding: Helmet and others: +(31-35)% to Lightning Resistance
+- Perfect Essence of Grounding: Gloves: (26-30)% of Lightning Damage taken Recouped as Life
+- Lesser Essence of Alacrity: Focus, Wand: (13-15)% increased Cast Speed | Staff: (19-23)% increased Cast Speed
+- Essence of Alacrity: Focus, Wand: (16-18)% increased Cast Speed | Staff: (24-28)% increased Cast Speed
+- Greater Essence of Alacrity: Focus, Wand: (22-24)% increased Cast Speed | Staff: (34-37)% increased Cast Speed
+- Perfect Essence of Alacrity: Focus, Wand: (18-20)% increased Mana Cost Efficiency | Staff: (28-32)% increased Mana Cost Efficiency
+- Lesser Essence of Opulence: Helmet, Ring, Amulet, Boots, Gloves: (6-10)% increased Rarity of Items found
+- Essence of Opulence: Helmet, Ring, Amulet, Boots, Gloves: (11-14)% increased Rarity of Items found
+- Greater Essence of Opulence: Helmet, Ring, Amulet, Boots, Gloves: (15-18)% increased Rarity of Items found
+- Perfect Essence of Opulence: Gloves: (10-15)% increased Quantity of Gold Dropped by Slain Enemies
+- Lesser Essence of Command: Sceptre: Allies in your Presence deal (35-44)% increased Damage
+- Essence of Command: Sceptre: Allies in your Presence deal (55-64)% increased Damage
+- Greater Essence of Command: Sceptre: Allies in your Presence deal (75-89)% increased Damage
+- Perfect Essence of Command: Sceptre: Aura Skills have (15-20)% increased Magnitudes
