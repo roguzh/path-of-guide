@@ -4,6 +4,7 @@ name: release
 on:
   push:
     branches: [main]
+    paths-ignore: ['README.md', 'docs/images/**']
   workflow_dispatch:
 permissions:
   contents: write

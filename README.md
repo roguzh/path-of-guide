@@ -12,6 +12,40 @@
 
 Path of Guide is a small bar that sits on top of the game. Point at an item, press <kbd>Ctrl</kbd>+<kbd>C</kbd>, and the bar shows its price. No account, no build and no AI needed for that.
 
+<p align="center"><a href="#features">Features</a> · <a href="#requirements">Requirements</a> · <a href="#get-started">Get started</a> · <a href="#set-up-the-ai-chat-optional">AI setup</a> · <a href="#what-it-touches">Privacy</a></p>
+
+## Features
+
+| | What you get | Needs |
+|---|---|---|
+| 💰 **Instant prices** | Press <kbd>Ctrl</kbd>+<kbd>C</kbd> on currency, runes, essences, gems, uniques and more | Nothing |
+| 🔎 **Similar items for sale** | The official trade site opens with the search filled in, and listings are compared with your item | Path of Exile login |
+| ⭐ **Rare gear rating** | Jackpot, Maybe or Skip, based on mod tiers | Your build code |
+| ⚖️ **Better than mine?** | What you gain and lose compared with the gear you wear | Your build code |
+| 🗺️ **Map check** | Warns about waystone mods that are dangerous for your build | Your build code |
+| 📈 **Character tips** | What to upgrade, campaign rewards you missed, why you died | Your build code |
+| 💬 **Ask an AI** | Questions about an item, a craft or your build | Claude plan or free Gemini key |
+
+## Requirements
+
+**To check prices**
+
+- Windows 10 or 11 (64-bit)
+- Path of Exile 2 on PC, with the game language set to **English**
+- The game in **Windowed Fullscreen** or **Windowed** mode, so the bar can sit on top
+- An internet connection
+
+**No API key is needed for prices.**
+
+**For the extras (all optional)**
+
+| Extra | What you need | API key? |
+|---|---|---|
+| Gear comparison, map check, tips | A build code from poe.ninja or Path of Building 2 | No |
+| Trade site | A Path of Exile account. You log in on the site itself | No |
+| AI chat with Claude | A paid Claude plan. The app installs Claude Code for you | No |
+| AI chat with Gemini | A Google account | **Yes, a free one** ([how to get it](#gemini-free)) |
+
 ## The bar
 
 It stays out of the way and changes when you copy something.
@@ -44,7 +78,7 @@ Press <b>▾</b> on the bar to open the full view.
 2. If Windows says it protected your PC, press **More info**, then **Run anyway**. The installer is not signed.
 3. In game, point at an item and press <kbd>Ctrl</kbd>+<kbd>C</kbd>.
 
-That is all you need for prices. A short setup guide opens the first time and helps with the optional parts below.
+That is all you need for prices. A short setup guide opens the first time and helps with the optional parts.
 
 | Keys | What they do |
 |---|---|
@@ -52,22 +86,40 @@ That is all you need for prices. A short setup guide opens the first time and he
 | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> | Check it with exact mod tiers |
 | <kbd>Alt</kbd>+<kbd>G</kbd> | Show or hide Path of Guide |
 
-## Optional extras
+## Load your character and compare items
 
-**Load your character** to compare gear, get upgrade tips and check maps. Copy your build code from poe.ninja or Path of Building 2, and it loads by itself.
+**Load your character** in one of two ways. Once you copy the code, it loads by itself.
+
+- **poe.ninja:** open your character on [poe.ninja/poe2/builds](https://poe.ninja/poe2/builds) and copy its Path of Building code. Your character has to be public.
+- **Path of Building 2:** open Import/Export Build, import your character, then generate and copy the code.
+
+Copy a new code after big gear or level changes.
 
 **Look for similar items.** One click opens the official trade site with the search already filled in. Listings are lined up against your item, stat by stat.
 
 <p align="center"><img src="docs/images/trade.png" width="720" alt="Trade listings compared with your item"></p>
 
-**Ask an AI** about an item, your build or what to do next. Pick one in Settings:
-
-| | Cost | Setup |
-|---|---|---|
-| Claude | Needs a paid Claude plan | Press **Set up Claude** and sign in |
-| Gemini | Free key, with daily limits | Get a key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) and paste it |
-
 <sub>Pictures use sample data.</sub>
+
+## Set up the AI chat (optional)
+
+Pick one. Everything else works without it.
+
+### Gemini (free)
+
+1. Open [aistudio.google.com/apikey](https://aistudio.google.com/apikey) and sign in with Google.
+2. Create an API key and copy it.
+3. In Path of Guide, open **⚙ Settings**, set **Chat uses** to **Gemini (free key)**, paste the key and press **Save**.
+
+The free plan has daily limits, and Google may read your chats. The key is saved on your PC. Keep it private.
+
+### Claude (paid plan)
+
+1. In Path of Guide, open **⚙ Settings** and press **Set up Claude**.
+2. A window installs Claude Code if you don't have it, then your browser opens to sign in.
+3. When Settings says **Claude is ready**, you can ask questions.
+
+The app never sees your password.
 
 ## Good to know
 
