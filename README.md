@@ -18,33 +18,34 @@ Path of Guide is a small bar that sits on top of the game. Point at an item, pre
 
 | | What you get | Needs |
 |---|---|---|
-| 💰 **Instant prices** | Press <kbd>Ctrl</kbd>+<kbd>C</kbd> on currency, runes, essences, gems, uniques and more | Nothing |
+| 💰 **Instant prices** | Press <kbd>Ctrl</kbd>+<kbd>C</kbd> on currency, runes, essences, gems, uniques and more | No key, no account |
 | 🔎 **Similar items for sale** | The official trade site opens with the search filled in, and listings are compared with your item | Path of Exile login |
 | ⭐ **Rare gear rating** | Jackpot, Maybe or Skip, based on mod tiers | Your build code |
 | ⚖️ **Better than mine?** | What you gain and lose compared with the gear you wear | Your build code |
 | 🗺️ **Map check** | Warns about waystone mods that are dangerous for your build | Your build code |
 | 📈 **Character tips** | What to upgrade, campaign rewards you missed, why you died | Your build code |
-| 💬 **Ask an AI** | Questions about an item, a craft or your build | Claude plan or free Gemini key |
+| 💬 **Ask an AI** | Questions about an item, a craft or your build | Paid Claude plan **or** free Gemini API key |
 
 ## Requirements
 
-**To check prices**
+### Keys and accounts
+
+| For | You need | Cost |
+|---|---|---|
+| **Instant prices** | Nothing. Prices come from [poe.ninja](https://poe.ninja), which needs no key | Free |
+| **AI chat**, pick one | **Claude:** a paid Claude plan ([setup](#claude-paid-plan)) | Paid |
+| | **Gemini:** a Gemini API key ([how to get it](#gemini-free)) | Free, with daily limits |
+| **Gear rating, comparison, map check, tips** | A build code from poe.ninja or Path of Building 2 ([how to get it](#load-your-character-and-compare-items)) | Free |
+| **Trade site** | A Path of Exile account. You log in on the site itself | Free |
+
+You only need the AI row if you want to use the chat. The app works without it.
+
+### Your PC
 
 - Windows 10 or 11 (64-bit)
 - Path of Exile 2 on PC, with the game language set to **English**
 - The game in **Windowed Fullscreen** or **Windowed** mode, so the bar can sit on top
 - An internet connection
-
-**No API key is needed for prices.**
-
-**For the extras (all optional)**
-
-| Extra | What you need | API key? |
-|---|---|---|
-| Gear comparison, map check, tips | A build code from poe.ninja or Path of Building 2 | No |
-| Trade site | A Path of Exile account. You log in on the site itself | No |
-| AI chat with Claude | A paid Claude plan. The app installs Claude Code for you | No |
-| AI chat with Gemini | A Google account | **Yes, a free one** ([how to get it](#gemini-free)) |
 
 ## The bar
 
